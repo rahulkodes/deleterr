@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.5](https://github.com/rfsbraz/deleterr/compare/v0.3.4...v0.3.5) (2026-12-14)
+
+
+### Features
+
+* **unraid:** add a Community Applications XML template ([#417](https://github.com/rfsbraz/deleterr/issues/417)) ([abdd178](https://github.com/rfsbraz/deleterr/commit/abdd1788dc1e3e89c48b7bc2631ea5260c63bcf2))
+
 ## [0.3.4](https://github.com/rfsbraz/deleterr/compare/v0.3.3...v0.3.4) (2026-11-26)
 
 
